@@ -2,7 +2,7 @@
 
 A simple and user-friendly **Student Information System** built using **Node.js, Express.js, and Pug**. This application allows users to manage student records through a clean web interface.
 
-## 🚀 Features
+## Features
 
 * Create/Add new student records
 * View all student records
@@ -12,7 +12,7 @@ A simple and user-friendly **Student Information System** built using **Node.js,
 * Responsive and user-friendly interface
 * Pug template engine for dynamic pages
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 * **Node.js**
 * **Express.js**
@@ -22,7 +22,7 @@ A simple and user-friendly **Student Information System** built using **Node.js,
 * **JavaScript**
 * **JSON File Storage**
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 student-info-app/
@@ -52,7 +52,7 @@ student-info-app/
     └── error.pug
 ```
 
-## ⚙️ Installation
+## Installation
 
 Clone the repository:
 
