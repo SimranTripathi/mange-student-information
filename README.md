@@ -11,6 +11,7 @@ A simple and user-friendly **Student Information System** built using **Node.js,
 * Store student data in a JSON file
 * Responsive and user-friendly interface
 * Pug template engine for dynamic pages
+* view detail and update
 
 ##  Technologies Used
 
