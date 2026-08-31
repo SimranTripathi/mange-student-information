@@ -5,8 +5,8 @@ A simple and user-friendly **Student Information System** built using **Node.js,
 ## Features
 
  **  Create/Add new student records
- **  View all student records
- **  View complete student details
+ *  View all student records
+  * View complete student details
  **  Update/Edit student information
  **  Delete student records
  **  Store and manage student data in a JSON file
