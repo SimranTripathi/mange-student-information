@@ -4,19 +4,19 @@ A simple and user-friendly **Student Information System** built using **Node.js,
 
 ## Features
 
- **  Create/Add new student records
+ *  Create/Add new student records
  *  View all student records
   * View complete student details
- **  Update/Edit student information
- **  Delete student records
- **  Store and manage student data in a JSON file
- **  Responsive and user-friendly interface
- **  Use Pug Template Engine for dynamic web pages
- **  Separate View Details page for each student
- **  Update Student form with existing data pre-filled
- **  Form validation for student information
- **  Success/error messages after Add, Update, and Delete operations
- **  CRUD operations: Create, Read, Update, Delete
+ *  Update/Edit student information
+ *  Delete student records
+ *  Store and manage student data in a JSON file
+ *  Responsive and user-friendly interface
+ *  Use Pug Template Engine for dynamic web pages
+ *  Separate View Details page for each student
+ *  Update Student form with existing data pre-filled
+ *  Form validation for student information
+ *  Success/error messages after Add, Update, and Delete operations
+ *  CRUD operations: Create, Read, Update, Delete
 
 ##  Technologies Used
 
