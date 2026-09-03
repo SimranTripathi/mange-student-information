@@ -104,7 +104,7 @@ http://localhost:3000
 ##Screenshot
 <img width="2879" height="1473" alt="Screenshot 2026-08-18 201458" src="https://github.com/user-attachments/assets/ba801aa8-f5a0-48f8-b9a8-b35cf95f1229" />
 
-**Learning Outcomes – Student Information System
+##Learning Outcomes – Student Information System
 
 After completing the Student Information System project, students will be able to:
 
