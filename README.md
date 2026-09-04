@@ -118,6 +118,7 @@ After completing the Student Information System project, students will be able t
 * Improve problem-solving and programming skills through practical implementation.
 * Understand basic concepts of data security and validation.
 * Gain experience in developing a complete real-world information management system.
+* Improve update and delete 
 
 ## 🎯 Purpose
 
