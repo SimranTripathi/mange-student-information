@@ -18,15 +18,15 @@ A simple and user-friendly **Student Information System** developed using **Node
  *  Success/error messages after Add, Update, and Delete operations
  *  CRUD operations: Create, Read, Update, Delete
 
-##  Technologies Used
+## Technologies Used
 
-* **Node.js**
-* **Express.js**
-* **Pug**
-* **HTML5**
-* **CSS3**
-* **JavaScript**
-* **JSON File Storage**
+* **Node.js** – Used for server-side development and application runtime.
+* **Express.js** – Used to build the backend and handle server requests.
+* **Pug** – Used as a template engine for creating dynamic web pages.
+* **HTML5** – Used to structure the web pages.
+* **CSS3** – Used for styling and responsive design.
+* **JavaScript** – Used to add functionality and interactivity.
+* **JSON File Storage** – Used to store and manage application data.
 
 ##  Project Structure
 
