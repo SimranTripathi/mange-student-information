@@ -106,19 +106,21 @@ http://localhost:3000
 
 ## Learning Outcomes – Student Information System
 
-After completing the Student Information System project, students will be able to:
+After completing the **Student Information System** project, students will be able to:
 
-* Understand the basic concepts of Student Management Systems.
-* Develop skills in CRUD operations — Create, Read, Update, and Delete student records.
-* Manage and organize student information efficiently using a database.
-* Apply frontend and backend development concepts in a real-world project.
-* Implement search, update, and delete functionality for student records.
-* Understand database connectivity and data handling.
+* Understand the basic concepts and working of a Student Information Management System.
+* Develop skills in **CRUD operations** — Create, Read, Update, and Delete student records.
+* Add and manage student information efficiently using a database.
+* **Update existing student records** whenever required.
+* **Delete student records** securely and efficiently.
+* Implement search functionality to quickly find student information.
+* Apply frontend and backend development concepts in a real-world application.
+* Understand database connectivity, data storage, and data handling.
 * Design a responsive and user-friendly interface.
-* Improve problem-solving and programming skills through practical implementation.
-* Understand basic concepts of data security and validation.
-* Gain experience in developing a complete real-world information management system.
-* Improve update and delete 
+* Implement basic data validation and security practices.
+* Improve problem-solving and programming skills through practical development.
+* Gain hands-on experience in developing a complete **real-world information management system**.
+
 
 ## 🎯 Purpose
 
