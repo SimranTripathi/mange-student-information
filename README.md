@@ -1,32 +1,32 @@
 # Student Information System
 
-A simple and user-friendly **Student Information System** developed using **Node.js, Express.js, and Pug**. The application provides an easy-to-use web interface for efficiently managing and maintaining student records.
+A simple and user-friendly **Student Information System** built using **Node.js, Express.js, and Pug**. The application provides a web-based interface to efficiently manage student records and perform essential **CRUD (Create, Read, Update, Delete)** operations.
 
 ## Features
 
- *  Create/Add new student records
- *  View all student records
-  * View complete student details
- *  Update/Edit student information
- *  Delete student records
- *  Store and manage student data in a JSON file
- *  Responsive and user-friendly interface
- *  Use Pug Template Engine for dynamic web pages
- *  Separate View Details page for each student
- *  Update Student form with existing data pre-filled
- *  Form validation for student information
- *  Success/error messages after Add, Update, and Delete operations
- *  CRUD operations: Create, Read, Update, Delete
+* Add new student records
+* View all student records
+* View complete details of individual students
+* Edit and update student information
+* Delete student records
+* Store student data using JSON file storage
+* Responsive and user-friendly interface
+* Dynamic web pages using the Pug Template Engine
+* Separate details page for each student
+* Pre-filled update form with existing student information
+* Form validation for student data
+* Success and error messages for Add, Update, and Delete operations
+* Complete CRUD functionality
 
 ## Technologies Used
 
-* **Node.js** – Used for server-side development and application runtime.
-* **Express.js** – Used to build the backend and handle server requests.
-* **Pug** – Used as a template engine for creating dynamic web pages.
-* **HTML5** – Used to structure the web pages.
+* **Node.js** – Provides the server-side runtime environment.
+* **Express.js** – Handles server requests, routing, and backend functionality.
+* **Pug** – Used as a template engine to create dynamic web pages.
+* **HTML5** – Provides the structure of the web pages.
 * **CSS3** – Used for styling and responsive design.
-* **JavaScript** – Used to add functionality and interactivity.
-* **JSON File Storage** – Used to store and manage application data.
+* **JavaScript** – Adds functionality and interactivity to the application.
+* **JSON File Storage** – Stores and manages student records.
 
 ##  Project Structure
 
