@@ -9,6 +9,7 @@ A simple and user-friendly **Student Information System** built using **Node.js,
 * View complete details of individual students
 * Edit and update student information
 * Delete student records
+* use for storage 
 * Store student data using JSON file storage
 * Responsive and user-friendly interface
 * Dynamic web pages using the Pug Template Engine
