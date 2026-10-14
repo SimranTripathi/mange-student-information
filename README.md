@@ -28,6 +28,7 @@ A simple and user-friendly **Student Information System** built using **Node.js,
 * **CSS3** – Used for styling and responsive design.
 * **JavaScript** – Adds functionality and interactivity to the application.
 * **JSON File Storage** – Stores and manages student records.
+* **MongoDB** - Store the data.
 
 ##  Project Structure
 
