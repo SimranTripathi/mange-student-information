@@ -1,6 +1,7 @@
 # Student Information System
 
 A simple and user-friendly **Student Information System** built using **Node.js, Express.js, and Pug**. The application provides a web-based interface to efficiently manage student records and perform essential **CRUD (Create, Read, Update, Delete)** operations. record all details 
+Details storage 
 
 ## Features
 
